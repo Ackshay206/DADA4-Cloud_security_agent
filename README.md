@@ -1,8 +1,8 @@
 # DADA4: A cloud security agent
 
-**Deployed app:** your app's main address here, without `/cloud`
+**Deployed app:** https://cloud-security-agent-fdu8.onrender.com
 
-**Where it is hosted:** the name of your host
+**Where it is hosted:** Render
 
 **Model:** gemini-3.5-flash-lite
 
